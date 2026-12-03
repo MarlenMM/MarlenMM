@@ -71,13 +71,13 @@ heads; 480 tests.\
 ### Education
 
 - **KAIST**, B.S. in AI Computing, 2026 – present
-- **Harbin Institute of Technology**, Global Summer School, July 2026: AI & Machine Learning (97/100), Basics of
-  Machine Learning (91/100), Intelligent Software Engineering practice (90/100)
+- **Harbin Institute of Technology**, Global Summer School, July 2026: Artificial Intelligence and Machine Learning
+  (97/100), Basics of Machine Learning (91/100), Computing+Intelligent Technology Practice (90/100)
 
 ### Toolkit
 
-**Languages:** Python, TypeScript, JavaScript, SQL, C/C++\
-**ML:** PyTorch, diffusers, scikit-learn, statsmodels, sentence-transformers, FAISS, MLX, ONNX Runtime\
-**Systems:** FastAPI, SQLAlchemy/Alembic, React, Streamlit, Gradio, SQLite, GitHub Actions\
+**Languages:** Python, Java, C, SQL\
+**ML:** PyTorch, diffusers, scikit-learn, statsmodels, sentence-transformers, MLX, ONNX Runtime\
+**Systems:** FastAPI, SQLAlchemy/Alembic, Streamlit, Gradio, SQLite, GitHub Actions\
 **Practice:** pytest, Hypothesis, Playwright, ruff, mypy, pre-registration, bootstrap confidence intervals\
 **Spoken:** English (IELTS 8.0), Kazakh and Russian (native)
