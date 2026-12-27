@@ -1,7 +1,7 @@
 ## Marlen Melis
 
 B.S. student in **AI Computing** at **KAIST**. Focused on machine learning systems, information retrieval,
-LLM evaluation, computer vision, and quantitative software engineering.
+LLM systems and evaluation, computer vision, and quantitative and full-stack software engineering.
 
 [LinkedIn](https://www.linkedin.com/in/marlenmelis) · [marlen.melis@kaist.ac.kr](mailto:marlen.melis@kaist.ac.kr) · Daejeon, South Korea
 
