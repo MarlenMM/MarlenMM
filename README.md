@@ -30,7 +30,7 @@ a frozen test split), grammar-constrained decoding, and a verification and repai
 <sub>Python · MLX · Outlines Core · sentence-transformers · scikit-learn · SQLite FTS5 · Streamlit</sub>
 <br clear="right">
 
-<a href="https://github.com/MarlenMM/rescue-router"><img align="right" width="280" src="assets/rescue-router.jpg" alt="Rescue Router viewer: a simulated route by truck, boat and foot to one house, drawn over a drone photo with predicted flooding"></a>
+<a href="https://github.com/MarlenMM/rescue-router"><img align="right" width="280" src="assets/rescue-router-route.jpg" alt="Rescue Router viewer: a simulated route by truck, boat and foot to one house, drawn over a drone photo with predicted flooding"></a>
 
 **[Rescue Router](https://github.com/MarlenMM/rescue-router)** · [live viewer](https://marlenmm.github.io/rescue-router/)\
 Maps flood damage in drone photos and simulates rescue routes to houses by truck, boat, and foot. In a pre-registered
