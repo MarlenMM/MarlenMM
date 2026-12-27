@@ -62,7 +62,7 @@ dependencies and **157 offline tests**.\
 <sub>Python · Google GenAI · Node.js · SMTP · GitHub Actions</sub>
 <br clear="right">
 
-<a href="https://github.com/MarlenMM/theme-worlds"><img align="right" width="280" src="assets/theme-worlds.jpg" alt="A Theme Worlds panorama: floating-island fantasy fused with a medieval kingdom"></a>
+<a href="https://github.com/MarlenMM/theme-worlds"><img align="right" width="280" src="assets/theme-worlds-panoramas.webp" alt="Two full Theme Worlds panoramas: a volcanic lava world fused with a flooded metropolis, and an arctic ice cave fused with a snowy village"></a>
 
 **[Theme Worlds](https://github.com/MarlenMM/theme-worlds)** · [live viewer](https://marlenmm.github.io/theme-worlds/)\
 Seamless 360° panoramas from an unmodified Stable Diffusion v1.5. A MultiDiffusion sampler written from scratch uses
