@@ -79,7 +79,7 @@ Python safety layer that checks and repairs the replies of a `gpt-4o-mini` menta
 standard library. Across **216 simulated conversations** rated by an LLM judge, those failing at least one of four main
 safety risks fell from **112 to 9**, and the ratings for conversation quality rose slightly. Research prototype,
 evaluated only with simulated users and not for clinical use.\
-<sub>Python stdlib · LLM Evaluation · Bootstrap Confidence Intervals · pytest</sub>
+<sub>Python stdlib · LLM Safety · Prompt Engineering · Bootstrap Confidence Intervals · pytest</sub>
 <br clear="right">
 
 ### Education
